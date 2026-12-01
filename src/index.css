@@ -82,8 +82,9 @@ h2 { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 700; }
   color: var(--surface);
 }
 
-.marque-logo { display: inline-flex; align-items: center; gap: 0.75rem; color: var(--green-deep) !important; font-family: 'Manrope', sans-serif; font-size: 1.12rem !important; font-weight: 800 !important; letter-spacing: -0.05em; }
-.logo-img { display: block; width: 104px; height: 44px; object-fit: contain; }
+.marque-logo { display: inline-flex; align-items: center; gap: 0.65rem; color: #08264b !important; font-family: 'Manrope', sans-serif; font-size: 1.12rem !important; font-weight: 800 !important; letter-spacing: -0.05em; }
+.logo-img { display: block; width: 44px; height: 44px; object-fit: contain; }
+.nom-marque-accent { color: #f17700; }
 .liens-navigation { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
 
 .grille, .grille-articles {
@@ -179,7 +180,7 @@ textarea { min-height: 130px; resize: vertical; }
   .barre-nav .conteneur, .barre-navigation { align-items: flex-start; flex-direction: column; gap: 0.8rem; }
   .liens-navigation { width: 100%; gap: 0.25rem; overflow-x: auto; padding-bottom: 0.25rem; }
   .barre-nav a, .barre-navigation a { flex: 0 0 auto; }
-  .logo-img { width: 90px; height: 40px; }
+  .logo-img { width: 40px; height: 40px; }
   .grille, .grille-articles { grid-template-columns: 1fr; }
   .titre-section { align-items: flex-start; flex-direction: column; }
 }

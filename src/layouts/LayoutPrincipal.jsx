@@ -6,8 +6,8 @@ export default function LayoutPrincipal() {
       <nav className="barre-nav" aria-label="Navigation principale">
         <div className="conteneur barre-navigation">
           <Link to="/" className="marque-logo">
-            <img className="logo-img" src="/logo-teranga-blog.png" alt="" />
-            <span>Teranga Blog</span>
+            <img className="logo-img" src={`${import.meta.env.BASE_URL}logo-teranga-blog.svg`} alt="" />
+            <span className="nom-marque"><span>Teranga</span> <span className="nom-marque-accent">Blog</span></span>
           </Link>
           <div className="liens-navigation">
             <NavLink to="/" end>Accueil</NavLink>
